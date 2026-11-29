@@ -36,6 +36,18 @@ The repository is intended to support independent research. It is not a pre-writ
 6. **Use musical evidence.** Where relevant, connect historical claims to scores, audible features, performance practice, and specific works.
 7. **Record disagreement.** Preserve competing interpretations and counterexamples rather than forcing premature consensus.
 
+## Integrated research materials
+
+| File | Contents |
+|---|---|
+| [Master bibliography](01_literature/bibliography.csv) | Searchable sources, versions, access, and report provenance |
+| [Annotated bibliography](01_literature/annotated-bibliography.md) | Source notes with stable IDs and original report locations |
+| [Thematic research map](07_synthesis/thematic-research-map.md) | Coverage, overlaps, and gaps across six themes |
+| [Chronological map](02_historical_context/chronological-map.md) | Dated events and competing periodizations |
+| [Claim–source evidence matrix](07_synthesis/claim-evidence-matrix.csv) | Claims, source roles, verification status, and related scores |
+| [Debates, gaps, and research questions](07_synthesis/scholarly-debates-and-research-gaps.md) | Competing interpretations and eleven open research questions |
+| [Five original reports](raw_reports/README.md) | Original files, checksums, and exported-citation index |
+
 ## Repository map
 
 | Path | Purpose |

@@ -1,0 +1,85 @@
+# 欧洲音乐“Baroque”时期：史学分期、区域差异与风格转型文献研究档案
+
+## 研究范围与史学问题
+
+本检索将“Baroque”视为一个需要被检验的史学概念，而不是预先接受的、天然存在于约 1600–1750 年间的统一风格。现代音乐史写作中常见的“early Baroque / middle Baroque / late or high Baroque”三分法仍具有教学和检索价值，但其历史实体性受到持续质疑：Tim Carter指出，约 1600–1640、1640–1690、1690–1750 的边界本身就相当模糊，而且这种划分带有德国和英美音乐史传统的偏向；Richard Taruskin则更激进地把“Baroque”和“Classical”都视为后设、anachronistic 的史学标签，而非十七、十八世纪音乐家自己使用的时期概念。citeturn395982search4turn395982search5
+
+这种质疑并不意味着“Baroque”完全无用。较早的风格史范式，尤其 Manfred Bukofzer 的 *Music in the Baroque Era*，确实能够用一套相对连贯的框架说明 basso continuo、concertato style、monody、opera、instrumental idioms、tonality 与 concerto 等现象，并明确以 early / middle / late Baroque 组织材料；其目录本身就把“phases of Baroque music”“early Baroque in Italy”“early and middle Baroque in the northern countries”“late Baroque”作为解释骨架。citeturn678551search1 但后来的 Carter、Lorenzo Bianconi、James Webster 与 Cambridge histories 更倾向把十七、十八世纪理解为多种 repertoire、institutions 和 local practices 并存、交换和竞争的历史空间，而不是一个单一“Baroque style”逐步成熟的过程。citeturn395982search0turn196574view2turn196574view0
+
+因此，现有研究大体形成三种并不完全兼容的用法。第一种把 **Baroque 当作 style-period**，以若干风格特征和代表作曲家界定；第二种把它作为约 1600–1750 的**方便性 chronological container**；第三种则把这一时期理解为意大利、法国、德语区、英格兰等相互连接但制度、体裁和审美逻辑不同的**multiple interacting musical cultures**。Oxford Bibliographies 目前仍把 Baroque 定义为一种传统上的 “style-period”，但同时明确警告其边界模糊、地域偏见明显，而且 1580 左右的晚期文艺复兴实践已经包含许多通常被视为“早期巴洛克”的特征。citeturn395982search4
+
+检索优先采用大学出版社专著、Cambridge/Oxford 大型音乐史、peer-reviewed journals 以及仍在后续研究中被反复讨论的经典史学著作。以下 15 项并非为了建立一个单一叙事，而是为了保留相互冲突的 periodization、style history、institutional history 与 regional history 模型。
+
+## “Baroque”与早、中、晚期分期的有效性
+
+Bukofzer 是传统三阶段模型最清楚的参照点之一。他把 Renaissance 与 Baroque 之间的差异描述为一种“stylistic unity”的解体，并将意大利 monody、concertato practice 与 opera 放在 early Baroque，将意大利 bel canto、Venetian opera 等放在 middle Baroque，再把约 1700 年前后的“rise of tonality”、concerto 与“luxuriant counterpoint”归入 late Baroque；最后通过 Bach 与 Handel 的“fusion/coordination of national styles”构成高潮。citeturn678551search1 这种模型的优点是解释力强，并且能把 repertoire、texture、form 和 national styles 放入统一时间轴；其弱点则是容易让 Bach、Handel 成为历史终点，并把同时期但不符合这条轨迹的 repertories 处理为旁支。
+
+Carter 对这种模型作了明显修正。他认为“early / middle / high”仍可作为概括性术语，但约 1600、1640、1690、1750 都不是欧洲各地同步发生的音乐边界；法国人甚至可能更自然地把 Lully–Rameau 传统理解为 *musique classique*，而不是“Baroque”。他还指出，把开端推到约 1580 很常见，因为很多所谓 Baroque 特征来自晚期 Renaissance 的 aesthetics 与 performance practice。citeturn395982search4turn395982search8 这直接削弱了“1600 年发生断裂”的强版本。
+
+Taruskin 更进一步认为，传统课程中所谓 Baroque/Classical periodization 是二十世纪音乐史学所建构的框架；“baroque”直到十八世纪才被用于音乐，并带有贬义，而“classical”作为我们今天理解的作曲家群体标签更晚。其 Oxford history 因而按 seventeenth and eighteenth centuries 而不是“Baroque/Classical”安排卷册，并明确希望读者重新思考这些传统分类。citeturn395982search2turn395982search5
+
+对“晚期 Baroque”最重要的反驳来自 James Webster。他认为，就欧洲整体而言，让 Baroque 一直延伸到约 1750 是不可维持的；许多地区在约 1720 后已经进入一个独立的“central eighteenth century”，其主要特征是 international Italian opera system、Enlightenment、neoclassicism、galant，以及稍后的 sensibility，而不是 High Baroque 的继续。Webster 因而提出约 1670–1720 的 late Baroque、约 1720–1780 的“central eighteenth century”、约 1780–1830 的另一阶段，而不是 1750 一刀切。citeturn196574view0turn196574view1
+
+Daniel Heartz 的 *Music in European Capitals: The Galant Style, 1720–1780* 为 Webster 的反周期化提供大量 repertoire 层面的支持。Heartz 不把 1720–1750 当成“Baroque 的最后三十年”，而是追踪 Naples、Venice、Dresden、Mannheim、Paris、London、St Petersburg、Madrid 等城市中的 galant idioms、Italian opera、concerto 与早期 symphony 网络；这使“向 Classical 的 transition”看起来不像单向进化，而更像 1720 年后不同城市中心之间的长期重组。citeturn167583search0turn167583search1
+
+目前较稳妥的史学结论因此不是宣布三阶段分期“错误”，而是把它理解为一种 **heuristic taxonomy**：它非常适合描述某些意大利—德语区风格史发展，但不能自动推广为整个欧洲 1600–1750 年的同步历史。Webster 的约 1720 分界、Carter 的地域警告以及 Heartz 的城市网络都构成强有力的反例。citeturn395982search4turn196574view0turn167583search1
+
+## 区域文化与跨区域流动
+
+意大利最容易被传统叙事写成“Baroque 的起源地”，因为 monody、basso continuo、early opera、Venetian commercial opera、cantata、oratorio、sonata、concerto 等重要实践都与意大利中心密切相关。Bianconi却强调十七世纪音乐的核心特征之一恰恰是“plurality of coexistent musical styles”：polyphonic madrigal 并非瞬间消失，而是在 concertato、continuo 与新的 instrumental practices 出现时继续存在；音乐出版、剧院企业、宫廷与城市市场也共同改变了 repertory 的生产条件。citeturn196574view2
+
+Rosand 对 Venice 的研究尤其能够阻止把“opera 的发明”简化成 Florence Camerata 的一次性事件。她指出，1637 年 Venice 出现 public commercial opera 后，opera 才在新的经济、职业和表演环境中形成可复制的 genre conventions；librettists、impresarios、singers、prima donnas 与 theatre entrepreneurs 的作用与作曲家一样关键。Rosand把 Venice 看成“the beginning of the art as we still know it”，但她同时明确承认 Florence、Mantua、Rome 等早期 court opera 的先行经验。citeturn107905view3turn678551search5 这意味着“opera 起源”至少有两个合理答案：若问最早的实验性 dramma per musica，Florence/Mantua 是中心；若问后来可复制、商业化并跨欧洲传播的 opera institution，则 Venice 1637 以后更关键。
+
+法国的发展不能仅解释为对意大利创新的“迟到接受”。Bukofzer 的传统叙述已注意到法国对 Italian opera 的抵抗以及 ballet de cour、comédie-ballet、tragédie lyrique 的独立路线。citeturn678551search1 Harris-Warrick 对 Lully 及其后继者的研究进一步表明，French opera 的结构不能只用 Italian aria/recitative 模型衡量：divertissement、chorus、dance、staging 与政治化的 spectacle 是作品 dramaturgy 的组成部分；她的章节从舞者数量、dance-types、chaconne/passacaille 到 orchestration 和 phrase structure 都显示，法国舞台实践本身构成一种独立的 musical-theatrical logic。citeturn107905view1
+
+德语区则特别不适合“新风格替代旧风格”的线性模型。Joel Lester 对 1592–1802 年 German theory 的研究显示，modal thinking 与 major-minor principles 长期并存；其章节甚至专门讨论“Persistence of Modal Theory”，说明理论语言并未随着所谓“functional tonality”出现而同步更新。citeturn811782view3 德语地区同时吸收 Italian concertato、French dance、Lutheran chorale、older counterpoint 等不同资源，因此 Bach 式综合可以被描述为跨风格共存的一个结果，但不应倒过来把此前一百多年理解成必然走向 Bach 的准备阶段。Bukofzer 的“fusion of national styles”本身正显示这些 national idioms 在十八世纪初仍被当作可区分的资源。citeturn678551search1
+
+英格兰提供了另一个明显反例。Peter Holman 对 Purcell 的研究强调，Purcell 一方面“obsessed with formal counterpoint”，熟悉前一世纪 English tradition，另一方面又积极吸收 1680 年代最新的 Italian style；作品因此不是“polyphony 被 homophony 取代”的例子，而是旧 English contrapuntal idioms 与新的 continental practices 的并置和重组。citeturn196574view3 Restoration 以后宫廷、Chapel Royal 与 theatre 的重建还意味着英格兰音乐变化必须结合 institutions 来解释，而不能仅靠抽象 style chronology。citeturn196574view3turn438642search3
+
+跨区域比较因此不支持“意大利发明—法国抵抗—德国综合—英国模仿”这一过度整齐的故事。Italy 本身就包含 Florence、Rome、Venice、Bologna、Naples 等不同制度环境；French tragédie lyrique 有不同的 dramaturgical grammar；German-speaking lands 保留 modal/contrapuntal traditions；England 则在 Restoration institutions 中重新组合本土、French 与 Italian elements。citeturn196574view2turn107905view1turn811782view3turn196574view3
+
+## 核心争议：opera、tonality、texture 与社会制度
+
+**Opera 的“起源”** 是定义问题，而不是单纯的年代问题。Nino Pirrotta 对 Florentine Camerata 的经典研究本身就通过“temperaments and tendencies”提醒读者：Camerata 并非一个思想和创作目标完全一致的集体；文章发表于 *The Musical Quarterly* 40/2，169–189 页。citeturn678551search6turn678551search7 Rosand 则把注意力从“first opera”转向 genre formation：Venice 在 1637 年以后形成的公共商业剧院、职业 librettist、impresario、star singer 以及可重复的 dramatic-musical conventions，才使 opera 具备后来欧洲所认识的制度形态。citeturn107905view3 Bianconi 与 Walker 更直接从 production、consumption 与 political function 分析 opera，批评仅用“spirit of the baroque”“absolutism”等宏大抽象概念解释整个十七世纪舞台文化。citeturn834900search0 因而，“opera 发源于 Camerata”与“modern operatic genre 在 Venice 成型”并不互相排斥；它们回答的是不同问题。
+
+**Tonality 的兴起** 同样不存在一个普遍接受的“诞生年份”。Bukofzer 把“rise of tonality”放入 late Baroque 章节，形成约 1700 年前后完成的经典叙事。citeturn678551search1 Carl Dahlhaus 则把问题改写为更长时段的 compositional transformation：从以 intervals 和 contrapuntal relations 为基础的 composition，逐渐转向 chordal organization，并通过 Josquin、frottola、Monteverdi 等跨越 Renaissance/Baroque 边界的材料追踪这一变化。citeturn811782view2 Lester 的 German evidence 又显示，即使 major/minor key organization 已广泛运作，理论家仍可能继续以 modes、octave species、church keys 等语言思考。citeturn811782view3 因此“tonality 出现”至少可能指 compositional syntax、cadential practice、key system、theoretical terminology 或 listener expectation；不同定义会得到不同日期。
+
+**Polyphony 与 homophony** 也不宜被写成前后替代。Bianconi指出，十七世纪初 polyphonic madrigal 的衰退与 concertato/basso continuo 的兴起确实构成重要变化，但他把这一时期描述为多种 styles 共存，而不是一种 texture 消灭另一种。citeturn196574view2 Holman 的 Purcell 研究是具体 counterexample：到 1680–90 年代，dense formal counterpoint 仍然可以与 Italianate modern idioms 同时存在。citeturn196574view3 Bukofzer所谓 late Baroque 的“luxuriant counterpoint”本身也说明，若把 Baroque 仅定义为 melody-plus-accompaniment 或 homophony，就无法解释 Bach、Handel 乃至许多 church genres。citeturn678551search1
+
+**社会制度的解释力度** 是二十世纪后期史学与早期 style-history 最明显的差别之一。Stephen Rose 指出，十七世纪的城市增长、战争、宫廷政治、职业化和新的 market outlets 与音乐生活的分化同步发生；他特别讨论 virtuoso performers、audiences、music trade、training、employment 以及 court/civic demand，同时谨慎地用 “may well have contributed” 描述社会动荡与风格碎片化之间的关系，而没有把两者处理为简单因果。citeturn107905view2 Bianconi 与 Walker 对 opera 的研究同样将 production 与 consumption 置于解释中心；Rosand 的 Venice 则显示 institution 可以直接改变 genre 的可复制性和职业结构。citeturn834900search0turn107905view3 这些研究支持“institutional history 是不可缺少的解释层”，但不支持“资本市场/宫廷制度单独造成新风格”这种强因果命题。
+
+## 核心文献与可验证书目
+
+| 来源 | 主要用途与立场 | 可核查页码 | DOI / 稳定入口 | Access status |
+|---|---|---|---|---|
+| **Carter, Tim. “Renaissance, Mannerism, Baroque.”** In *The Cambridge History of Seventeenth-Century Music*, ed. Tim Carter & John Butt. Cambridge UP, 2005. | 对“Baroque”本身、地域问题、style 与 periodization 的直接史学反思；适合作为概念入口。citeturn395982search8turn395982search9 | pp. 1–26；其中 “Baroque” p.12 起，“Some geographical problems” p.16，“Issues of style” p.20。citeturn395982search9 | DOI: `10.1017/CHOL9780521792738.002` | Cambridge 摘要/书目信息公开；正文通常需机构订阅。 |
+| **Taruskin, Richard. *The Oxford History of Western Music, Vol. 2: Music in the Seventeenth and Eighteenth Centuries*.** Oxford UP, 2009. | 明确质疑 Baroque/Classical 传统 periodization 的 anachronism。citeturn395982search2turn395982search5 | Preface pp. xxi–xxv 可核查。citeturn395982search5 | DOI: `10.1093/actrade/9780195384826.001.1` | Oxford 摘要、部分章节 extract 公开；完整正文需订阅/购买。 |
+| **Bukofzer, Manfred F. *Music in the Baroque Era: From Monteverdi to Bach*.** New York: W. W. Norton, 1947. | 经典 style-history；early/middle/late Baroque 模型的重要来源，也是后续史学批判的参照系。citeturn678551search0turn678551search1 | “Phases” p.16；Italy p.20 起；Northern countries p.71；middle Italy p.118；France p.141；England p.180；late Baroque p.219；sociology p.394。citeturn678551search1 | 无 DOI；WorldCat/Google Books 有稳定书目记录。 | Google Books 可见较完整目录与部分内容；版权全文不属 OA。 |
+| **Buelow, George J. *A History of Baroque Music*.** Bloomington: Indiana University Press, 2004. ISBN 9780253343659. | 现代大篇幅综合史，尤其重视十七世纪；适合与 Bukofzer 的旧范式比较。citeturn881259search0turn881259search13 | 701 pp.；在线目录可检索，具体论点建议按章节复核。 | 稳定出版社记录：Indiana University Press；无统一 DOI 显示。 | 出版社元数据公开；电子/纸本正文付费。 |
+| **Hill, John Walter. *Baroque Music: Music in Western Europe, 1580–1750*.** New York: W. W. Norton, 2005. ISBN 9780393978001. | 把起点前推至 1580，适合讨论 Renaissance continuity 和 regional comparison。citeturn881259search1turn881259search7 | xx + 525 pp.; 公开预览的逐页范围有限。 | Google Books / library catalogue 稳定记录；无 DOI。 | 书目信息公开，全文非 OA。 |
+| **Bianconi, Lorenzo. *Music in the Seventeenth Century*.** Trans. David Bryant. Cambridge UP, 1987. | 强调 coexistent styles、social functions、music publishing 与 entrepreneurs；明显弱化单一路线 style history。citeturn196574view2 | Early Decades pp.1–44；Problems pp.45–104；全书 360 pp.citeturn196574view2 | DOI: `10.1017/CBO9780511586132` | Cambridge 元数据和部分内容公开；正文需机构访问/购买。 |
+| **Pirrotta, Nino. “Temperaments and Tendencies in the Florentine Camerata.” *The Musical Quarterly* 40/2 (1954): 169–189.** | Camerata 内部差异与 opera-origin historiography 的经典论文；用于反对把 Camerata 当成单一“宣言集团”。citeturn678551search6turn678551search7 | pp.169–189。 | DOI: `10.1093/mq/XL.2.169` | Oxford 书目/摘要公开；正文访问受限。 |
+| **Rosand, Ellen. *Opera in Seventeenth-Century Venice: The Creation of a Genre*.** Berkeley: University of California Press, 1991. | 从 1637 后 public commercial opera、genre conventions 和职业结构重新定义 opera “origins”。citeturn678551search3turn107905view3 | UC digital edition 有逐章/逐页导航；例如 introduction 讨论 Venice public opera 起点约 pp.10–11。citeturn107905view3 | DOI e-book: `10.1525/9780520934566`; stable UC archive: `ark:/13030/ft3199n7sm` | **开放全文**的 UC Press archive 可访问。 |
+| **Bianconi, Lorenzo & Thomas Walker. “Production, Consumption and Political Function of Seventeenth-Century Opera.” *Early Music History* 4 (1984): 209–296.** | opera 的生产、消费、patronage 与 political function；对“Baroque spirit”等抽象解释持批判态度。citeturn834900search0 | pp.209–296。 | DOI: `10.1017/S0261127900000450` | Cambridge 摘要及参考文献公开；完整正文通常需订阅。 |
+| **Dahlhaus, Carl. *Studies on the Origin of Harmonic Tonality*.** Trans. Robert O. Gjerdingen. Princeton UP, 1990. | 将 tonality 的形成处理为 intervallic → chordal composition 的长时段问题，而非约 1600/1700 的单点革命。citeturn811782view2 | 406 pp.; 涉及 Josquin、frottola、Monteverdi 等跨期案例。citeturn811782view2 | eISBN 9781400861316；De Gruyter/Princeton 数字版 DOI 系统可检索。 | 出版社 overview 公开；电子书正文付费。 |
+| **Lester, Joel. *Between Modes and Keys: German Theory, 1592–1802*.** Stuyvesant, NY: Pendragon Press, 1989. ISBN 9780918728777. | 证明 German theory 中 modal thinking 与 major/minor key concepts 长期共存。citeturn811782view3 | Legacy p.1；pre-Lippius p.21；mid-century p.47；“Toward Twenty-Four Keys” p.77；“Persistence of Modal Theory” p.133。citeturn811782view3 | Google Books / Open Library 稳定记录；无 DOI。 | Limited preview / library borrow 信息可用；非 OA 全文。 |
+| **Harris-Warrick, Rebecca. *Dance and Drama in French Baroque Opera: A History*.** Cambridge UP, 2016. | French opera 的 dance/divertissement/dramaturgy 独立逻辑；避免以 Italian opera 作为唯一比较标准。citeturn107905view1 | Lully pp.5ff.; construction pp.24ff.; dance foundations pp.82ff.; stage practice pp.105ff.; Campra-era pp.201ff.; epilogue p.446。citeturn107905view1 | DOI: `10.1017/CBO9781316481080` | Frontmatter OA；正文多需 Cambridge access。 |
+| **Holman, Peter. *Henry Purcell*.** Oxford UP, 1994. ISBN 9780198163404. | English exception：Purcell 同时依赖旧 English counterpoint 与新 Italian idioms，并嵌入具体 institutions。citeturn196574view3 | Oxford 章节可逐项检索；完整页码需订阅版本复核。 | DOI: `10.1093/oso/9780198163404.001.0001` | Abstract 公开；全文机构订阅/购买。 |
+| **Webster, James. “The Eighteenth Century as a Music-Historical Period?” *Eighteenth-Century Music* 1/1 (2004): 47–60.** | 最直接挑战“Baroque 到 1750”：主张约 1720–1780 为独立的 central eighteenth century。citeturn196574view0 | pp.47–60。 | DOI: `10.1017/S147857060400003X` | Abstract 全文公开；article body 通常需 access。 |
+| **Heartz, Daniel. *Music in European Capitals: The Galant Style, 1720–1780*.** New York: W. W. Norton, 2003. ISBN 9780393050806. | 通过 Naples、Venice、Dresden、Mannheim、Paris、London 等城市说明 1720 后并非只是“late Baroque”，而是 galant 与新体裁传播的欧洲网络。citeturn167583search0turn167583search1 | xxiv + 1078 pp.；章节由城市组织，Google Books 可检索部分页码。 | Norton/Google Books stable catalogue；无 DOI。 | 出版社介绍与 limited preview 公开；全文非 OA。 |
+
+## 证据、反例与尚未解决的问题
+
+关于 **1600 是否构成断裂**，传统证据包括 monody、continuo 与 early opera，但 Carter、Hill、Rose 与 Dahlhaus 的材料都使“断裂”变得不稳定：Ferrara 的 virtuoso court repertory 在十六世纪末已经出现 performer/audience 分化；harmonic thinking 的某些变化也必须追溯到更早的 Renaissance repertories。citeturn107905view2turn395982search4turn811782view2 因而，把 1600 作为教材章节边界是合理的，把它当成欧洲音乐结构同时转换的年份则缺乏支持。
+
+关于 **Baroque 是否是统一风格**，Bukofzer式定义仍能抓住 basso continuo、affect、rhetoric、concertato、ornamentation、virtuosity、tonal organization 等成组出现的历史特征；但 Carter 明确指出这些特征既不同时出现，也不在所有地区同样重要。citeturn678551search1turn395982search4 French dance opera、English contrapuntal sacred/theatrical traditions、German modal theory 和 Venetian commercial opera 构成重要 regional exceptions。citeturn107905view1turn196574view3turn811782view3turn107905view3
+
+关于 **opera origins**，尚无必要把 Florence、Mantua、Rome 与 Venice 排成互斥答案。Pirrotta解决的是 intellectual and aesthetic experiments 的内部复杂性，Rosand解决的是 genre institutionalization，Bianconi/Walker解决的是 production-consumption-political function；三者的 explanatory object 不同。citeturn678551search6turn107905view3turn834900search0 GitHub 项目中宜避免使用“opera was invented by the Camerata”这类没有限定词的句子。
+
+关于 **tonality**，最大的未决问题首先是定义。若 tonality 指 major/minor key system，若指 harmonic syntax，若指 compositional theory，若指 cadence 和 tonic hierarchy，所得时间线并不相同。Dahlhaus 和 Lester 尤其说明“musical practice 已经 tonal”与“theorists 已经用 tonal concepts 描述音乐”不是同一命题。citeturn811782view2turn811782view3 因而不宜把 Rameau、Corelli、Bach 或某个约 1700 的日期作为无争议的“tonality birth”.
+
+关于 **polyphony versus homophony**，材料支持“texture hierarchy 改变”而不是“polyphony 消失”。concertato、monody 和 continuo 的确增强了 outer-voice/harmonic organization，但 contrapuntal procedures 在 church music、keyboard music、instrumental genres 与 Purcell/Bach 等 repertories 中持续具有高度 prestige。citeturn196574view2turn196574view3turn678551search1 这也是把 Baroque 直接等同于 homophonic style 的主要反例。
+
+关于 **1750 和向 Classical music 的转型**，Webster 与 Heartz 提供了目前最有力的去目的论替代方案：约 1720 后的 galant、opera seria/buffa、new orchestral idioms 与城市网络已经构成新的历史环境，因此 Bach 于 1750 去世并不能自动成为全欧洲的结构性边界。citeturn196574view0turn167583search1 Cambridge 的十八世纪音乐史也明确选择按 church / theatre / salon and concert room 等实践领域组织材料，并鼓励把十八世纪理解为 interacting musical cultures，而不是必然通往 Haydn–Mozart 的 teleological development。citeturn395982search1
+
+就当前文献状态而言，最有证据支持的研究框架不是“找出真正的 Baroque 定义”，而是并列考察三层尺度：**period labels 的 historiography、regional/institutional musical cultures、以及具体 compositional practices 的不同时间线**。这些尺度有时重合，但并不要求同步；正因为如此，“Baroque”仍可作为检索和教学术语使用，却不应被默认成 1600–1750 年欧洲音乐中单一、同质、按 early–middle–late 线性发展的历史实体。citeturn395982search4turn395982search5turn196574view0turn395982search1

@@ -1,11 +1,11 @@
 # Literature and Bibliography
 
-This folder is the canonical register of secondary scholarship and scholarly reference works.
+This folder is the canonical register of scholarship, primary documents, scores, and institutional resources used in the research.
 
 ## Files
 
 - `bibliography.csv`: one row per unique source
-- `annotated-bibliography.md`: concise notes on priority sources (create as research progresses)
+- `annotated-bibliography.md`: concise notes on priority sources with report-level provenance
 
 ## Inclusion rules
 
