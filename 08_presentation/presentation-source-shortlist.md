@@ -15,6 +15,16 @@
 | Part III · From Experimentation to Consolidation（2:00） | [B43](../01_literature/annotated-bibliography.md#b43) Barnett、[W06](../01_literature/annotated-bibliography.md#w06) Vivaldi、[W08](../01_literature/annotated-bibliography.md#w08) Bach | Vivaldi 用一处合奏与独奏交接说明协奏曲的组织。Bach 用主题与应答的谱面标注说明多声部写作如何在调性框架内展开。 |
 | Conclusion · Music and Society（1:00） | [B08](../01_literature/annotated-bibliography.md#b08) 导论及已展示的例子 | 回到威尼斯个案中的双向关系。可以核对剧院制度如何提供持续演出的条件，以及演出走红后观众对新节目的需求如何反馈到供给。结尾与本组所用作品对应。 |
 
+## 与逐页演讲大纲的对应
+
+仓库另有 [PRESENTATION_OUTLINE.md](../PRESENTATION_OUTLINE.md)，其中把同一旋律的现代改编贯穿展示，并给出不同的历史案例组合。上面的历史片段可作为谱面、引文与听觉参照。若按逐页大纲排练，可优先采用下列对应材料，把 RV 356 和 BWV 849 留作体裁与织体备查，以免挤占改编的播放时段。
+
+| 逐页大纲 | 对应证据 |
+|---|---|
+| Slide 4 · Artusi / Monteverdi 与 *Cruda Amarilli* | 1600 年 [P08](../01_literature/annotated-bibliography.md#p08) 或 [P09](../01_literature/annotated-bibliography.md#p09) 校勘本、1605 年 [P14](../01_literature/annotated-bibliography.md#p14) 序言及曲集 [P15](../01_literature/annotated-bibliography.md#p15)、1607 年 [P16](../01_literature/annotated-bibliography.md#p16) 说明可按发生顺序核查。矩阵 C08–C09 仍保留原文和谱例的核验项。[期刊专题研究](https://sscm-jscm.org/jscm-issues/volume-18-no-1/seconda-pratica-counterpoint-and-politics/) |
+| Slide 8 · Vivaldi, *The Four Seasons* | 若主题落在器乐如何描绘诗意场景，可从《春》RV 269 第一乐章挑一个能对照十四行诗和谱面标记的片段。RV 356 仍适合单独演示独奏与合奏的组织。[Lincoln Center Chamber Music Society 曲目与解说](https://chambermusicsociety.org/about-the-music/compositions/vivaldi-four-seasons) |
+| Slide 9 · Bach, BWV 214 / BWV 248 | Netherlands Bach Society 有直接支持音乐重用的说明。展示时可对照 BWV 214 与 BWV 248 第一部开场合唱的对应段落，再说明庆典语境与歌词如何改变。谱版、音频和起止小节待双方对齐。[All of Bach 解说](https://www.bachvereniging.nl/en/christmas-oratorio-in-brief) |
+
 ## 文献与原件核查
 
 | 材料 | 经核对的定位与可用范围 |
